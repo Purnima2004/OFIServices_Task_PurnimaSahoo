@@ -1,0 +1,40 @@
+=== EDA Summary Report ===
+
+Total Demand Records: 120
+Total Units Sold: 160
+Average Weekly Total Demand (System-wide): 20.00
+
+--- Weekly Demand Trend ---
+2025-09-01: 19
+2025-09-08: 25
+2025-09-15: 18
+2025-09-22: 30
+2025-09-29: 18
+2025-10-06: 27
+2025-10-13: 21
+2025-10-20: 2
+
+--- Top Categories by Demand ---
+Product_Category
+Fashion            29
+Books              25
+Food & Beverage    24
+Home Goods         24
+Electronics        21
+Industrial         20
+Healthcare         17
+
+Average Lead Time (Days): 5.41
+
+=== Overstock Analysis (Snapshot) ===
+Total Categories (SKU proxies): 35
+Overstocked Categories (DOI > 60): 35 (100.0%)
+Estimated Value of Excess Inventory: INR 148,532,561.50
+
+Top 5 Overstock Offenders (by Excess Value):
+       Warehouse_ID Product_Category      DOI  Excess_Value
+34    WH005_Kolkata       Home Goods  19047.0  1.013096e+07
+27    WH004_Chennai       Home Goods  18074.0  9.611797e+06
+5      WH001_Mumbai            Books  29718.0  9.579705e+06
+20  WH003_Bangalore       Home Goods  17941.0  9.540831e+06
+2      WH001_Mumbai  Food & Beverage  16415.0  8.388888e+06
